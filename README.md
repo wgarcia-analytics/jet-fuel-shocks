@@ -15,3 +15,10 @@ Jet fuel and diesel split by 91 cents in four months. On May 18, 2026, jet fuel 
 **Finding:** Flight Disruption
 
 Only a disruption that lasted months moved the market. In the 20 trading days after COVID hit, jet fuel fell 12.1 cents against diesel, 4.3 times a normal 20-day move, and in the direction falling demand should push it. The FAA outage (January 2023) and the CrowdStrike outage (July 2024) never moved the gap more than 1.4 times normal. Disruptions that last hours or days don’t show up in jet fuel prices.
+
+
+**Finding:** Ground Stop
+
+Jet fuel fell 16% between the November 13 ground stop and November 23, but the ground stop wasn't the reason. Diesel, which planes don't burn, fell 14% over the same days. The whole oil market was falling on supply news: Middle East exports were coming back, and the IEA expected a global surplus. Liquidity Energy's daily updates for November 16 and 23 never mention the ground stop. Measured against diesel, it was an ordinary week. In the five trading days after, the gap fell 10.6 cents, less than a typical week over the past year (12.6 cents). On day one, jet fuel actually gained 3.8 cents on diesel, the opposite of what fewer flights should do. The 20-day result comes after the mid-December data update.
+
+Diesel starts in 2006, so New York Harbor heating oil stands in for 9/11 and serves as a cross-check on COVID.
